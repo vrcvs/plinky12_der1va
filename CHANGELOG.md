@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.3 (beta) – November 2026
+Fixes from the community-panels review (thanks mmalex!):
+- Changing a track's MODE to MONO or CHRD now reduces chords to single notes only in the current pattern; the other patterns keep theirs
+- Copying a pattern now copies its harmony progression too, as the manual says
+- Keyboard notes held while scrolling into the system settings are released
+
 ## 0.5.2 (beta) – November 2026
 First public release.
 
