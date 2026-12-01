@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.6 (beta) – December 2026
+- Blocks faceplate: a panel settings page (right side button up) with FACE = CHORDS / BLOCKS, saved on the Plinky. With BLOCKS, row 1 pads 13–15 become MIX, SND and GEN (a new sequence for the selected track)
+- Manuals: a "Blocks faceplate" section in chapter 4
+
 ## 0.5.3 (beta) – November 2026
 Fixes from the community-panels review (thanks mmalex!):
 - Changing a track's MODE to MONO or CHRD now reduces chords to single notes only in the current pattern; the other patterns keep theirs

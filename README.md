@@ -1,6 +1,6 @@
 # DER1VA by VRCVS
 
-**A polymetric 4-track sequencer for [Plinky 12](https://plinky12.com)** (designed for the Chords faceplate), freely inspired by **Kria**, the sequencer by [monome](https://monome.org) for ansible and grid.
+**A polymetric 4-track sequencer for [Plinky 12](https://plinky12.com)** (designed for the Chords faceplate, also works with Blocks), freely inspired by **Kria**, the sequencer by [monome](https://monome.org) for ansible and grid.
 
 Every track has its own rhythm, and every parameter (rhythm, notes, octaves, lengths, repeats) has its own loop and speed: the tracks drift against each other and the music never repeats the same way. Each track plays single notes, ready-made chords or free chords; a chord progression can steer them, a gentle drift keeps melodies alive, chance adds variation, and a keyboard in scale lets you play on top.
 
@@ -14,6 +14,7 @@ Every track has its own rhythm, and every parameter (rhythm, notes, octaves, len
 - **6 patterns**, each a full scene (rhythm, notes, track settings and its own progression), with copy, clear to a blank pattern and chain
 - **Live**: mutes, **FILL**, **SKIP**, and a 3-row keyboard always in key and scale
 - **Sound area** behind PRE: **PRE** (Plinky's sound picker, including your own presets and multisample banks from the SD card), **MIX** (volume, pan, delay and reverb send for the 4 tracks) and **SND** (the full Plinky sound editor: envelope, filters, chorus, sub, fold, sample, delay, reverb, EQ, XY pad). Shortcuts: hold PRE + T1–T4 = mixer, hold PRE + NOTE = sound editor
+- **Blocks faceplate**: set FACE = BLOCKS on the panel settings page (right side button up) and row 1 pads 13–15 become MIX, SND and GEN
 - **MIDI out** per track, **song save/load** with everything above
 
 ## Install
